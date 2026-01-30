@@ -1,0 +1,9 @@
+wwwroot\images\beef-wellington.jpg
+wwwroot\images\chocolate-souffle.jpg
+wwwroot\images\duck-confit.jpg
+wwwroot\images\grilled-salmon.jpg
+wwwroot\images\lobster-thermidor.jpg
+wwwroot\images\restaurant-tables.jpg
+wwwroot\images\truffle-risotto.jpg
+wwwroot\tooplate-bistro-elegance.css
+wwwroot\tooplate-bistro-scripts.js
